@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# SwiftPM
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode (if a project is later added)
+*.xcworkspace/
+*.xcodeproj/
+xcuserdata/
+DerivedData/
+
+# Logs
+*.log
+
